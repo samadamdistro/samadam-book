@@ -1,0 +1,7 @@
+# The Samadam Project
+
+Why another Linux distribution? Many perfectly good distributions already exist. At home, I presently use an employer-provided laptop from `System76` with a version of `Ubuntu` pre-installed, specialized appliances such as a router and NAS server running purpose-driven "free as in beer" systems like `opnSENSE` and `TrueNAS` that are built on top of `FreeBSD`, and custom-built desktop PCs mostly running `Arch Linux`. I also have laptops running `Windows` and `MacOSX`, televisions running `webOS` and `Android`, a mobile phone running `iOS`, and several pre-built small form-factor machines also running `Arch Linux`.
+
+I have built [Linux From Scratch](https://www.linuxfromscratch.org/lfs/view/systemd/index.html) on a few of these as well, following the basic instructions along with optional extras from [Beyond Linux From Scratch](https://www.linuxfromscratch.org/blfs/view/systemd/), and I have gone beyond that to document the process for acquiring, building, and integrating other components such as toolsets for scientific computing, hypervisors, container runtimes, and cluster management systems that are not included in the `Beyond Linux From Scratch` book.
+
+While I could simply contribute the instructions and patches I have created for the additional packages to `Beyond Linux From Scratch`, I have gone through the build process often enough to become somewhat frustrated with how time-consuming and unrepeatable it is, no matter how well-documented it may be. 

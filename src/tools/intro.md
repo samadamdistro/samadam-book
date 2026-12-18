@@ -1,0 +1,3 @@
+# Introduction
+
+At this point, it is time to begin building out the toolchain that will be used to build our initial set of packages for the installer. This toolchain is divided into two subsets, with the first subset consisting of tools that still have dependencies on the host system. These are cross-compiled using the cross-`binutils` and cross-`gcc` we just created, but other parts of their builds still depend on the host system. Once this first subset is complete, we will build the remaining tools using the newly-created root filesystem as a container root, in order to isolate from the host.
